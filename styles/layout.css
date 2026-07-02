@@ -1,14 +1,10 @@
-main {
-    display: flex;
-    flex-direction: column;
-
-    width: 320px;
+#app {
+    width: 100%;
     height: 100vh;
-    margin-inline: auto;
-    overflow: hidden;
 
-    position: relative;
+    display: grid;
 }
+
 
 #logo {
     width: 153px;
@@ -18,28 +14,33 @@ main {
     border-bottom-right-radius: 12px;
 }
 
-#content {
+
+main {
     --pd-size: 20px;
 
     flex: 1;
-    padding: var(--pd-size);
+    width: 390px;
     min-height: 0;
+    padding: var(--pd-size);
+
+    margin-inline: auto;
+    overflow: hidden;
 
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
 
     & header {
-        margin-bottom: 32px;
+        display: flex;
+        flex-direction: column;
+        gap: .75rem;
+        margin-bottom: 2rem;
 
         & p {
-            margin-top: 4px;
-            margin-bottom: 12px;
+            margin-top: .25rem;
         }
     }
 
-    & #list {
+    & #schedules {
         overflow-y: auto;
 
         scrollbar-width: none;
@@ -51,9 +52,8 @@ main {
     }
 }
 
-footer {
-    flex-shrink: 0;
 
+footer {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -62,6 +62,7 @@ footer {
     background-color: var(--background-tertiary);
 }
 
+
 button {
     width: fit-content;
     height: fit-content;
@@ -69,10 +70,13 @@ button {
     border: none;
     border-radius: 12px;
     background-color: var(--background-brand);
+    box-shadow: 0 0 10px 1px var(--background-brand);
 
     font: var(--label-lg);
     text-transform: uppercase;
     color: #050505;
+
+    cursor: pointer;
 
     &:hover {
         background-color: var(--background-highlights);
@@ -81,14 +85,20 @@ button {
 
 
 @media(width >=80em) {
-    main {
-        flex-direction: row;
-        width: 100%;
+    #app {
+        grid-auto-flow: column;
+        grid-template-columns: 1fr 870px 1fr;
     }
 
-    #content {
+    main {
         --pd-size: 80px;
-        
+        width: 100%;
+
+        & header {
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+        }
     }
 
     footer {

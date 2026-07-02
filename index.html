@@ -16,31 +16,119 @@
 </head>
 
 <body>
-    <main>
-        <div id="logo">
+    <div id="app">
+        <header id="logo">
             <img src="./assets/logo.svg" alt="logo da mundo pet">
-        </div>
+        </header>
 
-        <div id="content">
+        <main>
             <header>
-                <h1>Sua agenda</h1>
-                <p>Aqui você pode ver todos os clientes e serviços agendados para hoje.</p>
-                <input type="date">
+                <div>
+                    <h1>Sua agenda</h1>
+                    <p>Aqui você pode ver todos os clientes e serviços agendados para hoje.</p>
+                </div>
+
+                <div class="select-wrapper">
+                    <img src="./assets/icons/calendar.svg" alt="icone calendario" class="icon">
+                    <span>02/07/2026</span>
+                    <img src="./assets/icons/arrow-down.svg" alt="seta para baixo" class="icon">
+                    <input type="date" id="date" name="date" required />
+                </div>
             </header>
 
-            <div id="list">
-                <ul>
-                    
-                </ul>
+            <div id="schedules">
+                <section class="schedule-period">
+                    <header>
+                        <div>
+                            <img src="./assets/icons/morning.svg" alt="Manhã" class="icon" />
+                            <strong>Manhã</strong>
+                        </div>
+                        <span>09h-12h</span>
+                    </header>
+                    <ul id="period-morning" class="period">
+                        <li>
+                            <div>
+                                <strong>09:00</strong>
+                                <div class="details">
+                                    <strong class="pet-name">Thor</strong>
+                                    <span class="divider">/</span>
+                                    <span class="owner-name">Fernanda Costa</span>
+                                </div>
+                            </div>
+                            <span class="service">Vacinação</span>
+                            <a href="">Remover agendamento</a>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="schedule-period">
+                    <header>
+                        <div>
+                            <img src="./assets/icons/afternoon.svg" alt="Manhã" class="icon" />
+                            <strong>Tarde</strong>
+                        </div>
+                        <span>13h-18h</span>
+                    </header>
+                    <ul id="period-afternoon" class="period">
+                        <li>
+                            <div>
+                                <strong>13:00</strong>
+                                <div class="details">
+                                    <strong class="pet-name">Mel</strong>
+                                    <span class="divider">/</span>
+                                    <span class="owner-name">João Souza</span>
+                                </div>
+                            </div>
+                            <span class="service">Corte de Unhas</span>
+                            <a href="">Remover agendamento</a>
+                        </li>
+                        <li>
+                            <div>
+                                <strong>14:00</strong>
+                                <div class="details">
+                                    <strong class="pet-name">Bella</strong>
+                                    <span class="divider">/</span>
+                                    <span class="owner-name">Pedro Martins</span>
+                                </div>
+                            </div>
+                            <span class="service">Aplicação de Anti-pulgas</span>
+                            <a href="">Remover agendamento</a>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="schedule-period">
+                    <header>
+                        <div>
+                            <img src="./assets/icons/night.svg" alt="Noite" class="icon" />
+                            <strong>Noite</strong>
+                        </div>
+                        <span>19h-21h</span>
+                    </header>
+                    <ul id="period-night" class="period">
+                        <li>
+                            <div>
+                                <strong>19:00</strong>
+                                <div class="details">
+                                    <strong class="pet-name">Max</strong>
+                                    <span class="divider">/</span>
+                                    <span class="owner-name">Camila Santos</span>
+                                </div>
+                            </div>
+                            <span class="service">Limpeza de Dentes</span>
+                            <a href="">Remover agendamento</a>
+                        </li>
+                    </ul>
+                </section>
             </div>
-        </div>
-        
+        </main>
+
         <footer>
             <button>
                 NOVO AGENDAMENTO
             </button>
         </footer>
-    </main>
+    </div>
 
     <script></script>
 </body>

@@ -54,6 +54,33 @@ h1 {
     color: var(--content-primary);
 }
 
-p {
+p, span {
     font: var(--p-md);
+}
+
+strong {
+    color: var(--content-primary);
+}
+
+a {
+    text-decoration: none;
+    font: var(--p-sm);
+    color: var(--content-tertiary);
+
+    &:hover {
+        color: var(--content-primary);
+        text-decoration: underline;
+    }
+}
+
+img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.icon {
+    width: 1.25rem;
+    height: 1.25rem;
 }

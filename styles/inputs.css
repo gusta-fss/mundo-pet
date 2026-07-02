@@ -1,0 +1,26 @@
+.select-wrapper {
+    width: 10.75rem;
+    height: 3rem;
+    padding: 12px;
+    background-color: inherit;
+    border-radius: 8px;
+    border: 2px solid var(--border-primary);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    position: relative;
+
+    & input[type="date"] {
+        position: absolute;
+        inset: 0;
+        z-index: 2;
+        opacity: 0;
+    }
+
+    & span {
+        font-size: 1rem;
+    }
+}
