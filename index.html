@@ -29,10 +29,12 @@
                 </div>
 
                 <div class="select-wrapper">
-                    <img src="./assets/icons/calendar.svg" alt="icone calendario" class="icon">
-                    <span>02/07/2026</span>
-                    <img src="./assets/icons/arrow-down.svg" alt="seta para baixo" class="icon">
-                    <input type="date" id="date" name="date" required />
+                    <div class="input-inner">
+                        <img src="./assets/icons/calendar.svg" alt="icone calendario" class="icon">
+                        <span>02/07/2026</span>
+                        <img src="./assets/icons/arrow-down.svg" alt="seta para baixo" class="icon">
+                        <input type="date" id="date" name="date" required />
+                    </div>
                 </div>
             </header>
 
@@ -45,6 +47,7 @@
                         </div>
                         <span>09h-12h</span>
                     </header>
+
                     <ul id="period-morning" class="period">
                         <li>
                             <div>
@@ -69,6 +72,7 @@
                         </div>
                         <span>13h-18h</span>
                     </header>
+
                     <ul id="period-afternoon" class="period">
                         <li>
                             <div>
@@ -105,6 +109,7 @@
                         </div>
                         <span>19h-21h</span>
                     </header>
+
                     <ul id="period-night" class="period">
                         <li>
                             <div>
@@ -121,10 +126,81 @@
                     </ul>
                 </section>
             </div>
+
+            <div id="modal">
+                <div class="modal-content">
+                    <img src="./assets/icons/close.svg" alt="fechar">
+                    <header>
+                        <h2>Agende um atendimento</h2>
+                        <p>Preencha os dados do cliente para realizar o agendamento:</p>
+                    </header>
+
+                    <form>
+                        <div class="input-wrapper">
+                            <label for="tutor-name">Nome do tutor</label>
+                            <div class="input-inner">
+                                <img src="./assets/icons/person.svg" alt="" class="icon">
+                                <input type="text" name="tutor-name" id="tutor-name" placeholder="Nome e Sobrenome"
+                                    required>
+                            </div>
+                        </div>
+
+                        <div class="input-wrapper">
+                            <label for="pet-name">Nome do pet</label>
+                            <div class="input-inner">
+                                <img src="./assets/icons/paw.svg" alt="" class="icon">
+                                <input type="text" name="pet-name" id="pet-name" placeholder="Nome do pet" required>
+                            </div>
+                        </div>
+
+                        <div class="input-wrapper">
+                            <label for="phone">Telefone</label>
+                            <div class="input-inner">
+                                <img src="./assets/icons/phone.svg" alt="" class="icon">
+                                <input type="text" name="phone" id="phone" placeholder="(00) 0 0000-0000" required>
+                            </div>
+                        </div>
+
+                        <div class="textarea-wrapper">
+                            <label for="description">Descrição do serviço</label>
+                            <div class="input-inner textarea">
+                                <textarea name="description" id="description" cols="20" rows="4"
+                                    placeholder="Exemplo: Banho e tosa"></textarea>
+                            </div>
+                        </div>
+
+                        <div class="date-time-info">
+                            <div class="select-wrapper">
+                                <label for="date">Data</label>
+
+                                <div class="input-inner">
+                                    <img src="./assets/icons/calendar.svg" alt="" class="icon">
+                                    <span>02/07/2026</span>
+                                    <img src="./assets/icons/arrow-down.svg" alt="seta para baixo" class="icon">
+                                    <input type="date" id="date" name="date" required />
+                                </div>
+                            </div>
+
+                            <div class="select-wrapper">
+                                <label for="time">Horário</label>
+
+                                <div class="input-inner">
+                                    <img src="./assets/icons/clock.svg" alt="" class="icon">
+                                    <span>12:00</span>
+                                    <img src="./assets/icons/arrow-down.svg" alt="seta para baixo" class="icon">
+                                    <input type="time" id="time" name="time" required />
+                                </div>
+                            </div>
+                        </div>
+
+                        <button id="form-buttom" style="margin-left: auto;">AGENDAR</button>
+                    </form>
+                </div>
+            </div>
         </main>
 
-        <footer>
-            <button>
+        <footer class="hide">
+            <button class="shadow">
                 NOVO AGENDAMENTO
             </button>
         </footer>

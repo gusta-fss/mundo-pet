@@ -1,0 +1,70 @@
+#modal {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex: 1;
+    padding: 40px 20px;
+    backdrop-filter: blur(4px);
+
+    & .modal-content {
+        width: 100%;
+        height: 100%;
+        padding: 40px 20px;
+        margin: auto;
+        border-radius: 12px;
+        background-color: var(--background-tertiary);
+        border: 1px solid var(--border-primary);
+
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+
+        position: relative;
+
+        & img[src*="close"] {
+            width: 36px;
+            height: 36px;
+
+            position: absolute;
+            top: 8px;
+            right: 8px;
+        }
+
+        &>header p {
+            margin-top: 4px;
+            margin-bottom: 28px;
+        }
+
+        @media(width >=80em) {
+            width: 480px;
+            height: fit-content;
+        }
+    }
+
+    & form {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+
+        overflow-y: auto;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+        &::-webkit-scrollbar {
+            display: none;
+        }
+
+        & .date-time-info {
+            display: grid;
+            gap: 16px;
+
+            @media (width >= 80em) {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        & #form-buttom {
+            margin-top: 12px;
+        }
+
+    }
+}

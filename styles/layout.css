@@ -1,8 +1,11 @@
 #app {
     width: 100%;
     height: 100vh;
-
     display: grid;
+
+    @media (width >= 80em) {
+        grid-template-columns: 1fr 870px 1fr;
+    }
 }
 
 
@@ -22,32 +25,43 @@ main {
     width: 390px;
     min-height: 0;
     padding: var(--pd-size);
-
     margin-inline: auto;
     overflow: hidden;
-
     display: flex;
     flex-direction: column;
+    position: relative;
 
-    & header {
-        display: flex;
-        flex-direction: column;
+    & > header {
+        display: grid;
         gap: .75rem;
         margin-bottom: 2rem;
 
         & p {
             margin-top: .25rem;
         }
+
+        & .select-wrapper {
+            width: 11.5rem;
+        }
     }
 
     & #schedules {
         overflow-y: auto;
-
         scrollbar-width: none;
         -ms-overflow-style: none;
-
         &::-webkit-scrollbar {
             display: none;
+        }
+    }
+
+    @media (width >= 80em) {
+        --pd-size: 80px;
+        width: 100%;
+
+        & > header {
+            grid-auto-flow: column;
+            align-items: center;
+            justify-content: space-between;
         }
     }
 }
@@ -57,20 +71,25 @@ footer {
     display: flex;
     align-items: center;
     justify-content: center;
-
     padding: 1.25rem;
     background-color: var(--background-tertiary);
+
+    @media (width >= 80em) {
+        background-color: inherit;
+        align-items: flex-end;
+        padding: 0 30px 30px 0;
+    }
 }
 
 
 button {
     width: fit-content;
-    height: fit-content;
+    min-width: max-content;
+    height: 3rem;
     padding: .75rem 1.5rem;
     border: none;
     border-radius: 12px;
     background-color: var(--background-brand);
-    box-shadow: 0 0 10px 1px var(--background-brand);
 
     font: var(--label-lg);
     text-transform: uppercase;
@@ -80,30 +99,5 @@ button {
 
     &:hover {
         background-color: var(--background-highlights);
-    }
-}
-
-
-@media(width >=80em) {
-    #app {
-        grid-auto-flow: column;
-        grid-template-columns: 1fr 870px 1fr;
-    }
-
-    main {
-        --pd-size: 80px;
-        width: 100%;
-
-        & header {
-            flex-direction: row;
-            align-items: center;
-            justify-content: space-between;
-        }
-    }
-
-    footer {
-        background-color: inherit;
-        align-items: flex-end;
-        padding: 0 30px 30px 0;
     }
 }
