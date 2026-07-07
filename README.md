@@ -1,1 +1,2 @@
-# mundo-pet
+# 🚀 Projeto MundoPet
+Projeto desenvolvido no curso Full-Stack da RocketSeat, que consiste na aplicação de técnicas HTML, CSS e JavaScript para criação de uma página web de agendamento de horários em um estabelecimento veterinario chamado MundoPet.

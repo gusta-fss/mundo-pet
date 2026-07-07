@@ -12,13 +12,13 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:opsz@14..32&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="./styles/index.css">
+    <link rel="stylesheet" href="src/styles/index.css">
 </head>
 
 <body>
     <div id="app">
         <header id="logo">
-            <img src="./assets/logo.svg" alt="logo da mundo pet">
+            <img src="./src/assets/logo.svg" alt="logo da mundo pet">
         </header>
 
         <main>
@@ -30,9 +30,9 @@
 
                 <div class="select-wrapper">
                     <div class="input-inner">
-                        <img src="./assets/icons/calendar.svg" alt="icone calendario" class="icon">
+                        <img src="./src/assets/icons/calendar.svg" alt="icone calendario" class="icon">
                         <span>02/07/2026</span>
-                        <img src="./assets/icons/arrow-down.svg" alt="seta para baixo" class="icon">
+                        <img src="./src/assets/icons/arrow-down.svg" alt="seta para baixo" class="icon">
                         <input type="date" id="date" name="date" required />
                     </div>
                 </div>
@@ -42,7 +42,7 @@
                 <section class="schedule-period">
                     <header>
                         <div>
-                            <img src="./assets/icons/morning.svg" alt="Manhã" class="icon" />
+                            <img src="./src/assets/icons/morning.svg" alt="Manhã" class="icon" />
                             <strong>Manhã</strong>
                         </div>
                         <span>09h-12h</span>
@@ -67,7 +67,7 @@
                 <section class="schedule-period">
                     <header>
                         <div>
-                            <img src="./assets/icons/afternoon.svg" alt="Manhã" class="icon" />
+                            <img src="./src/assets/icons/afternoon.svg" alt="Manhã" class="icon" />
                             <strong>Tarde</strong>
                         </div>
                         <span>13h-18h</span>
@@ -104,7 +104,7 @@
                 <section class="schedule-period">
                     <header>
                         <div>
-                            <img src="./assets/icons/night.svg" alt="Noite" class="icon" />
+                            <img src="./src/assets/icons/night.svg" alt="Noite" class="icon" />
                             <strong>Noite</strong>
                         </div>
                         <span>19h-21h</span>
@@ -129,7 +129,7 @@
 
             <div id="modal">
                 <div class="modal-content">
-                    <img src="./assets/icons/close.svg" alt="fechar">
+                    <img src="./src/assets/icons/close.svg" alt="fechar" class="close-btn">
                     <header>
                         <h2>Agende um atendimento</h2>
                         <p>Preencha os dados do cliente para realizar o agendamento:</p>
@@ -139,7 +139,7 @@
                         <div class="input-wrapper">
                             <label for="tutor-name">Nome do tutor</label>
                             <div class="input-inner">
-                                <img src="./assets/icons/person.svg" alt="" class="icon">
+                                <img src="./src/assets/icons/person.svg" alt="" class="icon">
                                 <input type="text" name="tutor-name" id="tutor-name" placeholder="Nome e Sobrenome"
                                     required>
                             </div>
@@ -148,7 +148,7 @@
                         <div class="input-wrapper">
                             <label for="pet-name">Nome do pet</label>
                             <div class="input-inner">
-                                <img src="./assets/icons/paw.svg" alt="" class="icon">
+                                <img src="./src/assets/icons/paw.svg" alt="" class="icon">
                                 <input type="text" name="pet-name" id="pet-name" placeholder="Nome do pet" required>
                             </div>
                         </div>
@@ -156,7 +156,7 @@
                         <div class="input-wrapper">
                             <label for="phone">Telefone</label>
                             <div class="input-inner">
-                                <img src="./assets/icons/phone.svg" alt="" class="icon">
+                                <img src="./src/assets/icons/phone.svg" alt="" class="icon">
                                 <input type="text" name="phone" id="phone" placeholder="(00) 0 0000-0000" required>
                             </div>
                         </div>
@@ -174,9 +174,9 @@
                                 <label for="date">Data</label>
 
                                 <div class="input-inner">
-                                    <img src="./assets/icons/calendar.svg" alt="" class="icon">
+                                    <img src="./src/assets/icons/calendar.svg" alt="" class="icon">
                                     <span>02/07/2026</span>
-                                    <img src="./assets/icons/arrow-down.svg" alt="seta para baixo" class="icon">
+                                    <img src="./src/assets/icons/arrow-down.svg" alt="seta para baixo" class="icon">
                                     <input type="date" id="date" name="date" required />
                                 </div>
                             </div>
@@ -185,9 +185,9 @@
                                 <label for="time">Horário</label>
 
                                 <div class="input-inner">
-                                    <img src="./assets/icons/clock.svg" alt="" class="icon">
+                                    <img src="./src/assets/icons/clock.svg" alt="" class="icon">
                                     <span>12:00</span>
-                                    <img src="./assets/icons/arrow-down.svg" alt="seta para baixo" class="icon">
+                                    <img src="./src/assets/icons/arrow-down.svg" alt="seta para baixo" class="icon">
                                     <input type="time" id="time" name="time" required />
                                 </div>
                             </div>
@@ -206,7 +206,7 @@
         </footer>
     </div>
 
-    <script></script>
+    <script type="module" src="src/main.js"></script>
 </body>
 
 </html>
